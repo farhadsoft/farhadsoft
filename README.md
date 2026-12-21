@@ -67,32 +67,19 @@ Software Engineer with **6+ years of .NET backend development** and **13+ years 
 
 ## 🛠 Tech Stack
 
-<table>
-  <tr>
-    <td><strong>Languages</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=cs" height="40" alt="C#" /></td>
-  </tr>
-  <tr>
-    <td><strong>.NET Stack</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=dotnet,blazor" height="40" alt=".NET Blazor" /></td>
-  </tr>
-  <tr>
-    <td><strong>Cloud</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,azure" height="40" alt="AWS Azure" /></td>
-  </tr>
-  <tr>
-    <td><strong>DevOps & IaC</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,terraform,githubactions" height="40" alt="Docker Terraform GitHub Actions" /></td>
-  </tr>
-  <tr>
-    <td><strong>Data</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=mssql,postgresql,redis,sqlite" height="40" alt="SQL Server PostgreSQL Redis SQLite" /></td>
-  </tr>
-  <tr>
-    <td><strong>Tools</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=visualstudio,rider,vscode,git" height="40" alt="Visual Studio Rider VSCode Git" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,aws,azure,docker,terraform,githubactions,postgres,redis,sqlite,linux,git,visualstudio,rider,vscode&perline=9" alt="C#, .NET, TypeScript, React, AWS, Azure, Docker, Terraform, GitHub Actions, PostgreSQL, Redis, SQLite, Linux, Git, Visual Studio, Rider, VS Code" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" />
+  <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+</p>
 
 <p><strong>Also working with:</strong> AWS ECS · Lambda · S3 · DynamoDB · Route 53 · Datadog · CloudWatch · Linux · Windows Server · Active Directory</p>
 

@@ -15,11 +15,48 @@
 
 ---
 
+## 🏗 Building now
+
+<table>
+<tr>
+<td width="62%" valign="top">
+
+### [ErpCore](https://github.com/farhadsoft/ErpCore) — open-source ERP for SMBs
+
+An ERP for small and medium businesses in **Azerbaijan, Ukraine, Poland and Germany** — a modern, open alternative to 1C.
+Sales, stock, payments and an **append-only double-entry ledger**, configured through metadata with AI help (AI only proposes validated JSON Patch, never code).
+
+**.NET 10 · PostgreSQL 17 (row-level security) · React · modular monolith** · self-host in two containers on a 2 GB VPS.
+
+[![Release](https://img.shields.io/github/v/release/farhadsoft/ErpCore?style=flat-square)](https://github.com/farhadsoft/ErpCore/releases)
+[![CI](https://github.com/farhadsoft/ErpCore/actions/workflows/ci.yml/badge.svg)](https://github.com/farhadsoft/ErpCore/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-AGPL--3.0%20%2B%20plugin%20exception-blue?style=flat-square)](https://github.com/farhadsoft/ErpCore/blob/main/LICENSE)
+[![Website](https://img.shields.io/badge/erpcore.dev-site-7B61FF?style=flat-square)](https://erpcore.dev)
+
+⭐ **v0.1.0 is out — a star helps the project get noticed.**
+
+</td>
+<td width="38%" valign="top">
+
+### RefactorCV — AI resume tailoring
+
+A SaaS that tailors a resume to a job description: upload your CV, paste the job posting, and get a tailored version in seconds, powered by Claude.
+
+**.NET · AWS · Claude API**
+
+[![RefactorCV](https://img.shields.io/badge/refactorcv.com-visit-2EA44F?style=flat-square)](https://refactorcv.com)
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 👋 About
 
 Software Engineer with **6+ years of .NET backend development** and **13+ years of Enterprise IT infrastructure and operations**. I build high-performance microservices on **AWS** (ECS, Lambda, DynamoDB) and **Azure**, automate CI/CD pipelines, and apply SRE principles to keep production services healthy under load. My hybrid background — software engineering on top of more than a decade running critical infrastructure — means I design systems that are not just correct, but operable, observable, and reliable from day one.
 
-- 🔭 **Currently** — High-traffic .NET 8 services and AWS serverless workloads
+- 🔭 **Currently** — Founder of [ErpCore](https://github.com/farhadsoft/ErpCore) (open-source ERP) and RefactorCV (AI resume tailoring)
 - 🧱 **Specialities** — C#, ASP.NET Core, microservices, CI/CD, observability, SRE principles
 - 🎯 **Edge** — Unique hybrid DevOps background — ideal for backend + SRE roles
 - 🌍 **Based** — Germany · Remote-friendly (CET)
@@ -74,16 +111,19 @@ Software Engineer with **6+ years of .NET backend development** and **13+ years 
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/farhadsoft/StockApp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=farhadsoft&repo=StockApp&theme=tokyonight&hide_border=true" alt="StockApp — REST API returning stock data by search" />
+  <a href="https://github.com/farhadsoft/ErpCore">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=farhadsoft&repo=ErpCore&theme=tokyonight&hide_border=true" alt="ErpCore — open-source ERP for SMBs" />
   </a>
-  <a href="https://github.com/farhadsoft/MiniWebApi">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=farhadsoft&repo=MiniWebApi&theme=tokyonight&hide_border=true" alt="MiniWebApi — .NET 6 minimal API in a single Program.cs" />
+  <a href="https://github.com/farhadsoft/KitchenCopilot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=farhadsoft&repo=KitchenCopilot&theme=tokyonight&hide_border=true" alt="KitchenCopilot — on-device ingredient detection and local-LLM recipes" />
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/farhadsoft/StaticBlazorApp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=farhadsoft&repo=StaticBlazorApp&theme=tokyonight&hide_border=true" alt="StaticBlazorApp — Blazor WebAssembly on Azure Static Web Apps" />
+  <a href="https://github.com/farhadsoft/StockApp">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=farhadsoft&repo=StockApp&theme=tokyonight&hide_border=true" alt="StockApp — REST API returning stock data by search" />
+  </a>
+  <a href="https://github.com/farhadsoft/DapperWebApi">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=farhadsoft&repo=DapperWebApi&theme=tokyonight&hide_border=true" alt="DapperWebApi — Dapper with ASP.NET Core Web API" />
   </a>
 </p>
 
